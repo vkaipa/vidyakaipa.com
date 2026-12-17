@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keepers · Play the long game</title>
+<meta name="description" content="One goal a month, a little money on the line, and a squad of friends cheering you on. Hit your goal and get that month's buy-in back. Miss it and it goes to a nonprofit we pick together.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Keepers">
+<meta property="og:title" content="Keepers · Play the long game">
+<meta property="og:description" content="One goal a month, a little money on the line, and a squad of friends cheering you on. Season 2027 sign-ups are open.">
+<meta property="og:url" content="https://vidyakaipa.com/keepers/">
+<meta property="og:image" content="https://vidyakaipa.com/keepers/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Keepers: Play the long game. A red number 27 jersey and three streak pins.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#faf8f5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#faf8f5;--ink:#15161a;--soft:#5d5f68;--card:#ffffff;--line:#ece9e4;--acc:#ff4d2e;--acc2:#139e90;--acct:#c9301a;--acc2t:#0b7a6f;--onacc:#fff;--tint:#fff0ec;--tint2:#e6f7f5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1115;--ink:#f3f2ef;--soft:#a3a6b0;--card:#1a1d23;--line:#2a2e36;--acc:#ff6a4d;--acc2:#3fd4c4;--acct:#ff6a4d;--acc2t:#3fd4c4;--onacc:#0f1115;--tint:#2a1a17;--tint2:#13302d}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1115;--ink:#f3f2ef;--soft:#a3a6b0;--card:#1a1d23;--line:#2a2e36;--acc:#ff6a4d;--acc2:#3fd4c4;--acct:#ff6a4d;--acc2t:#3fd4c4;--onacc:#0f1115;--tint:#2a1a17;--tint2:#13302d}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow:clip;position:relative}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;z-index:0;pointer-events:none}
+:root[data-theme=dark] .blob{opacity:.14}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .blob{opacity:.14}}
+.b1{width:520px;height:520px;background:#ff8a6b;top:-160px;left:-140px}
+.b2{width:460px;height:460px;background:#7fd8f0;top:40px;right:-160px}
+.b3{width:380px;height:380px;background:#ffd36b;top:620px;left:30%}
+.b4{width:460px;height:460px;background:#7fd8f0;top:2200px;left:-180px}
+.b5{width:420px;height:420px;background:#ff8a6b;bottom:0;right:-160px}
+.wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:28px max(4vw,16px) 56px}
+a{color:inherit}
+.top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--card);border-radius:24px;padding:clamp(20px,3vw,32px);box-shadow:0 1px 0 var(--line),0 12px 40px -18px rgba(0,0,0,.25)}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:700;background:var(--tint);color:var(--acct);padding:6px 12px;border-radius:999px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+h1{font-size:clamp(52px,8vw,84px);line-height:.95;font-weight:800;letter-spacing:-.035em;margin:18px 0 6px}
+.tag{font-size:clamp(20px,2.4vw,24px);font-weight:700;color:var(--acct);margin:0 0 16px}
+.lede{font-size:18px;color:var(--soft);margin:0 0 22px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.facts div{border:1.5px solid var(--line);border-radius:16px;padding:12px}
+.facts b{display:block;font-size:18px;line-height:1.25}.facts span{font-size:13px;color:var(--soft)}
+@media(max-width:480px){.facts{gap:8px}.facts div{padding:10px}.facts b{font-size:16px}.lede{font-size:17px}}
+@media(max-width:340px){.facts{grid-template-columns:minmax(0,1fr)}}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px}
+.btn.main{background:var(--acct);color:var(--onacc);border:0;cursor:pointer;font-family:inherit}.btn.ghost{color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn[disabled]{opacity:.6;cursor:progress}
+.note{font-size:13px;color:var(--soft);margin:14px 0 0}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.sh h2{font-size:20px;margin:0}.sh span{font-size:13px;color:var(--soft)}
+.row{display:grid;grid-template-columns:22px 40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.rk{font-weight:800;color:var(--soft);text-align:center}
+.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff}
+.nm b{display:block}.nm small{font-size:13px;color:var(--soft)}
+.bar{height:6px;border-radius:3px;background:var(--line);margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc2)}
+.tagp{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--acct);white-space:nowrap}
+.tagp.cold{background:transparent;color:var(--soft);border:1px solid var(--line)}
+h2.sec{font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:-.02em;margin:64px 0 8px}
+.sub{color:var(--soft);margin:0 0 20px;max-width:62ch}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}}
+.steps .card{padding:22px}
+.k{display:inline-block;font-size:13px;font-weight:800;color:var(--acc2t);background:var(--tint2);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.steps h3{font-size:20px;line-height:1.2;margin:0 0 8px}.steps p{margin:0;color:var(--soft);font-size:15px}
+.big .card{border:2px solid var(--acct);box-shadow:0 12px 40px -20px rgba(255,77,46,.5)}
+.big .k{color:var(--onacc);background:var(--acct)}
+.gtk{margin-top:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;font-size:15px;color:var(--soft)}
+@media(max-width:820px){.gtk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.gtk{grid-template-columns:minmax(0,1fr)}}
+.gtk p{margin:0;padding:12px 0;border-top:1px solid var(--line)}.gtk b{color:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.sched div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line)}
+.sched div:first-child{border-top:0;padding-top:0}
+@media(max-width:480px){.sched div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.sched b{color:var(--acct);font-size:15px}.sched h3{margin:0 0 2px;font-size:17px}.sched p{margin:0;color:var(--soft);font-size:15px}
+.big-n{font-size:clamp(56px,8vw,88px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.mbar{display:flex;height:52px;border-radius:14px;overflow:hidden;margin:16px 0 8px;font-weight:800;font-size:15px}
+.mbar div{display:flex;align-items:center;padding:0 14px;white-space:nowrap;overflow:hidden}
+.mbar .back{background:var(--acc2t);color:var(--onacc)}.mbar .give{background:var(--acct);color:var(--onacc);justify-content:center;padding:0}
+.legend{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:14px;color:var(--soft)}
+.kit{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-top:24px;background:var(--tint2)}
+.kit svg{width:96px;height:auto}
+.kit h3{margin:0 0 4px;font-size:20px}.kit p{margin:0;color:var(--soft)}
+.kit+.card{margin-top:24px}
+#money+.two{align-items:stretch}
+.pins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-align:center}
+.pins div{display:flex;flex-direction:column;align-items:center;gap:2px}
+.pins b{font-size:15px}.pins small{font-size:13px;color:var(--soft)}
+.pin{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:22px;color:#fff;margin-bottom:6px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.18),0 0 0 4px var(--card),0 0 0 6px var(--line)}
+.p1{background:var(--acc2)}.p2{background:#5b7cfa}.p3{background:linear-gradient(135deg,#f5c242,#e09a1a)}
+.fine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:820px){.fine{grid-template-columns:minmax(0,1fr)}}
+.fine h3{margin:0 0 6px;font-size:17px}.fine p{margin:0;color:var(--soft);font-size:15px}
+footer{text-align:center;color:var(--soft);font-size:14px;margin-top:56px}
+footer b{color:var(--ink)}
+
+.nav{display:flex;align-items:center;gap:16px;margin:0 0 20px}
+.brand{font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.02em}
+.links{display:flex;gap:4px;flex:1;white-space:nowrap}
+.links a{text-decoration:none;font-weight:600;font-size:15px;color:var(--soft);padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{color:var(--ink);background:var(--card)}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+.nav a:focus-visible,.links a:focus-visible{outline:3px solid var(--acct);outline-offset:2px}
+@media(max-width:640px){.links{display:none}.nav{justify-content:space-between}}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5;padding:10px 0;background:var(--bg);-webkit-backdrop-filter:blur(10px)}}
+dialog{border:0;padding:0;border-radius:24px;width:min(640px,calc(100vw - 24px));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(15,17,21,.55)}
+.dl-head{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 24px;background:var(--card);border-bottom:1px solid var(--line)}
+.dl-head h2{margin:0;font-size:22px}
+.x{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-size:22px;line-height:1;cursor:pointer;flex:none}
+.dl-body{padding:20px 24px 24px}
+fieldset{border:0;margin:0 0 22px;padding:0}
+legend{font-weight:800;font-size:17px;margin-bottom:10px;padding:0}
+.f{display:grid;gap:6px;margin-bottom:14px}
+.f label,.f .lab{font-weight:700;font-size:15px}
+.f small,.hint{font-size:13px;color:var(--soft);font-weight:400}
+input[type=text],input[type=tel],input[type=number],select,textarea{font:inherit;font-size:16px;width:100%;min-height:46px;padding:10px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc2t);outline-offset:1px;border-color:var(--acc2t)}
+.chk input:focus-visible,.x:focus-visible,.chips input:focus-visible+span{outline:3px solid var(--acct);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);font-weight:700;font-size:15px}
+.chips input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.months-in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:520px){.months-in{grid-template-columns:minmax(0,1fr)}}
+.chk{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;margin-bottom:10px;font-size:15px}
+.chk input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--acct)}
+.err{color:var(--acct);font-weight:700;font-size:14px;min-height:20px;margin:0 0 10px}
+.sent{font-weight:700;margin:0 0 14px;padding:12px 16px;border-radius:14px;background:var(--tint2);color:var(--acc2t)}
+.sent.bad{background:var(--tint);color:var(--acct)}
+.sent:empty{display:none}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:14px 16px;border-radius:16px;background:var(--tint2);margin:0 0 16px}
+.total b{font-size:22px}
+.summary{white-space:pre-wrap;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:14px;max-height:260px;overflow:auto;margin:0 0 14px;overflow-wrap:anywhere}
+.steps-n{padding-left:20px;margin:0 0 16px}.steps-n li{margin-bottom:8px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div><div class="blob b5"></div>
+<div class="wrap">
+  <nav class="nav" aria-label="Sections">
+    <a class="brand" href="#top">Keepers</a>
+    <div class="scroll links"><a href="#why">Why join</a><a href="#rules">Rules</a><a href="#schedule">Season</a><a href="#money">Money</a><a href="#more">FAQ</a></div>
+    <button class="btn main sm" type="button" data-join>I'm in</button>
+  </nav>
+
+  <div class="top" id="top">
+    <div class="card">
+      <span class="pill"><i></i>Season 2027 · Squad goal: 10 Keepers by December 31</span>
+      <h1>Keepers</h1>
+      <p class="tag">Play the long game.</p>
+      <p class="lede">One goal a month, a little money on the line, and a squad of friends cheering you on. Hit your goal and get that month's buy-in back. Miss it and it goes to a nonprofit we pick together. Either you crush your goals or you do some good (ideally both!).</p>
+      <div class="facts">
+        <div><b>$25/mo</b><span>suggested buy-in</span></div>
+        <div><b>The 6th</b><span>monthly check-in</span></div>
+        <div><b>~$35</b><span>optional Keepers jersey</span></div>
+      </div>
+      <div class="btns"><button class="btn main" type="button" data-join>I'm in</button><a class="btn ghost" href="#how">How it works</a></div>
+      <p class="note">Takes about 5 minutes. Open to friends in the US for now.</p>
+    </div>
+
+    <div class="card" id="table">
+      <div class="sh"><h2>The table</h2><span>Example, after the June matchday</span></div>
+      <div id="rows"></div>
+      <p class="note">Your buy-in isn't on here. That's between you and your goals, not the group.</p>
+    </div>
+  </div>
+
+  <h2 class="sec" id="why">Why join</h2>
+  <p class="sub">The money keeps you honest. The squad keeps it fun.</p>
+  <div class="steps">
+    <div class="card"><span class="k">Track it</span><h3>See your progress</h3><p>Your hit rate and streak update on the table every month, so you always know where you stand.</p></div>
+    <div class="card"><span class="k">Get inspired</span><h3>See what everyone's working on</h3><p>Everyone's goals are shared with the squad. Steal ideas, cheer people on, find a goal buddy.</p></div>
+    <div class="card"><span class="k">Get unstuck</span><h3>Get help at the huddles</h3><p>Bring a goal you're stuck on to a monthly huddle and figure it out together.</p></div>
+    <div class="card"><span class="k">Make friends</span><h3>Meet some new people</h3><p>If you want to! Huddles are optional, and you can also play privately with just a monthly text to me.</p></div>
+  </div>
+
+  <h2 class="sec" id="how">How a season works</h2>
+  <p class="sub">Four steps, January through December.</p>
+  <div class="steps">
+    <div class="card"><span class="k">Sign up</span><h3>Pick your goals</h3><p>One goal a month. Keep the same one all year (like reading a book a month) or pick something new each month.</p></div>
+    <div class="card"><span class="k">Buy in</span><h3>Pay up front</h3><p>Send me your full year in one Venmo payment. I suggest $25 a month, but pick whatever will actually motivate you. Add about $35 if you want a jersey.</p></div>
+    <div class="card"><span class="k">Matchday</span><h3>Hit it and get paid back</h3><p>Send me your proof by the 6th of the next month and I'll Venmo you that month's buy-in.</p></div>
+    <div class="card"><span class="k">The final</span><h3>The rest does some good</h3><p>Whatever isn't earned back gets pooled and donated in January 2028.</p></div>
+  </div>
+
+  <h2 class="sec" id="rules">The big four</h2>
+  <p class="sub">The rules that matter most. Everything else is below.</p>
+  <div class="steps big">
+    <div class="card"><span class="k">Buy-in</span><h3>Pay the full year up front</h3><p>You're in once your full 12-month buy-in lands as one Venmo payment. No installments (that's the whole point of having skin in the game!).</p></div>
+    <div class="card"><span class="k">Stoppage time</span><h3>End of the month, plus 5 days</h3><p>Life happens, so every month gets 5 days of stoppage time. Send me your proof by the 6th, or that month's buy-in goes to the pool.</p></div>
+    <div class="card"><span class="k">Free Hit</span><h3>One Free Hit, starting in May</h3><p>No free passes January through April. From May on, you get one free pass (we call it a Free Hit). You still get that month's money back, but it resets your streak.</p></div>
+    <div class="card"><span class="k">The pool</span><h3>Misses go to a good cause</h3><p>Missed months go into a pool, and every dollar of it goes to a nonprofit we vote on in September.</p></div>
+  </div>
+  <div class="gtk">
+    <p><b>Your goals.</b> Same goal every month, a different one each month, or a mix. It just has to be concrete: "be healthier" doesn't count, but "go to 8 yoga classes" does.</p>
+    <p><b>Proof.</b> Honor system. I'm not going to audit you, but share it anyway. A gym selfie or the cover of the book you finished is half the fun.</p>
+    <p><b>Transfer window.</b> In March, June, and September, you can swap the goal for any month that hasn't started yet.</p>
+    <p><b>What's shared.</b> Your goals and your spot on the table are shared with the squad. Your buy-in never is: pick any amount (even $0), and only you and I know it.</p>
+    <p><b>Need to step away?</b> No hard feelings. Money you haven't earned back goes to the pool, and you'll sit out the nonprofit vote.</p>
+    <p><b>Rather keep it private?</b> Pick "I just want to track my goals" when you sign up. You'll stay off the table, skip the huddles, and check in with me one-on-one.</p>
+    <p><b>Why April?</b> The first few months are when most resolutions fall apart, so that's where we hold the line.</p>
+  </div>
+
+  <div class="two">
+    <div>
+      <h2 class="sec" id="schedule">The season</h2>
+      <div class="card sched">
+        <div><b>January</b><span><h3>Kickoff</h3><p>Jerseys arrive. Wear yours to the first huddle (and everywhere else).</p></span></div>
+        <div><b>The 6th, monthly</b><span><h3>Matchday</h3><p>Text or DM me your result and proof. I send paybacks and update the table right after.</p></span></div>
+        <div><b>Once a month</b><span><h3>Huddle</h3><p>An optional get-together to share progress, swap tips, and get unstuck. We'll pick the date in the group chat.</p></span></div>
+        <div><b>March · June · September</b><span><h3>Transfer window</h3><p>A chance to check that your goals still fit your life and swap any that haven't started. Send me your swaps by the 6th.</p></span></div>
+        <div><b>September</b><span><h3>Nonprofit vote</h3><p>Everyone still in the league picks where the pool goes.</p></span></div>
+        <div><b>January 6, 2028</b><span><h3>Final whistle</h3><p>December results come in, pins go out, we donate the pool, and the final table goes up.</p></span></div>
+      </div>
+    </div>
+    <div>
+      <h2 class="sec">The table</h2>
+      <div class="card">
+        <p style="margin-top:0">After every matchday, I'll share the table with the group. It shows:</p>
+        <p><b>Hit rate:</b> the share of months you've hit so far.</p>
+        <p><b>Streak:</b> how many months in a row you've hit your goal. Using your free pass resets it.</p>
+        <p style="margin-bottom:0"><b>Huddles:</b> how many you've made it to.</p>
+      </div>
+      <div class="card kit">
+        <svg viewBox="0 0 120 110" role="img" aria-label="Keepers jersey">
+          <path d="M38 6 L18 14 L2 38 L20 50 L28 40 L28 104 L92 104 L92 40 L100 50 L118 38 L102 14 L82 6 Q60 20 38 6Z" fill="var(--acc)"/>
+          <path d="M38 6 Q60 20 82 6 L78 4 Q60 14 42 4Z" fill="var(--ink)" opacity=".85"/>
+          <path d="M28 40 L28 104 L40 104 L40 30Z" fill="#000" opacity=".08"/>
+          <text x="60" y="76" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="30" fill="#fff">27</text>
+        </svg>
+        <div><h3>Rep the squad</h3><p>Add a Keepers jersey (about $35) when you pay your buy-in. Same kit for everyone (Keepers on the front, 27 on the back) in a men's or women's cut, ready in January for kickoff. In SF? Pick yours up from me. Anywhere else, add $10 for shipping.</p></div>
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 4px;font-size:20px">Earn your pins</h3>
+        <p style="margin:0 0 16px;color:var(--soft)">Streaks earn pins, handed out at the final whistle (on me).</p>
+        <div class="pins">
+          <div><span class="pin p1">3</span><b>Hat Trick</b><small>3 months in a row</small></div>
+          <div><span class="pin p2">6</span><b>Halftime</b><small>6 months in a row</small></div>
+          <div><span class="pin p3">12</span><b>Clean Sheet</b><small>All 12 months</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="sec" id="money">Where the money goes</h2>
+  <div class="two">
+    <div class="card">
+      <div class="big-n">$300</div>
+      <p style="font-weight:700;margin:8px 0 10px">is the suggested buy-in: $25 a month, paid up front.</p>
+      <p style="margin:0;color:var(--soft)">Every month you hit your goal, I Venmo you $25 back after matchday. What you put in and what you get back stays between us.</p>
+    </div>
+    <div class="card">
+      <h3 style="margin:0">One example season</h3>
+      <div class="mbar" role="img" aria-label="275 dollars earned back, 25 dollars to the nonprofit">
+        <div class="back" style="width:91.7%">$275 back to you</div>
+        <div class="give" style="width:8.3%">$25</div>
+      </div>
+      <div class="legend"><span>10 goals hit + 1 free pass</span><span>1 miss, to the pool</span></div>
+      <p style="margin:18px 0 0;color:var(--soft)">Every dollar in the pool goes to the nonprofit. When you sign up, nominate one you care about. Everyone still in the league votes in September, and we donate in January 2028.</p>
+    </div>
+  </div>
+
+  <h2 class="sec" id="more">A few more things</h2>
+  <div class="fine">
+    <div class="card"><h3>If you live outside the US</h3><p>Venmo only works in the US, so message me first and we'll figure something out.</p></div>
+    <div class="card"><h3>If you're wondering about taxes</h3><p>Since the donation goes out under my name, it won't count as a tax deduction for you. Think of your buy-in as an investment in yourself.</p></div>
+    <div class="card"><h3>If the season ends early</h3><p>If we have to wrap up early for any reason, I'll send back every dollar that hasn't been earned back yet.</p></div>
+  </div>
+
+  <footer><b>Keepers</b> · Season 2027 · Questions? Just message me.</footer>
+</div>
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dl-head"><h2 id="dlg-title">Join Keepers</h2><button class="x" type="button" id="dlg-x" aria-label="Close">×</button></div>
+  <div class="dl-body">
+  <form id="f" novalidate>
+    <p class="hint" style="margin:0 0 18px">Takes about 5 minutes. Your draft stays on this device until you send it, in case you close this.</p>
+    <fieldset><legend>How do you want to play?</legend>
+      <div class="chips" role="radiogroup" aria-label="How do you want to play">
+        <label><input type="radio" name="mode" value="community" checked><span>I want the community</span></label>
+        <label><input type="radio" name="mode" value="private"><span>I just want to track my goals</span></label>
+      </div>
+      <p class="hint" id="mode-hint" style="margin:8px 0 0"></p>
+    </fieldset>
+    <fieldset><legend>About you</legend>
+      <div class="f"><label for="q-name">Name</label><input type="text" id="q-name" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="q-ig">Instagram handle <small>(optional)</small></label><input type="text" id="q-ig" name="ig" autocomplete="off"></div>
+      <div class="f"><label for="q-phone">Best number to text you</label><input type="tel" id="q-phone" name="phone" autocomplete="tel" required></div>
+      <div class="f"><label for="q-venmo">Venmo handle <small>(where I'll send your paybacks)</small></label><input type="text" id="q-venmo" name="venmo" autocomplete="off"></div>
+    </fieldset>
+    <fieldset><legend>Your buy-in</legend>
+      <div class="chips" role="radiogroup" aria-label="Monthly buy-in">
+        <label><input type="radio" name="buyin" value="0"><span>$0</span></label>
+        <label><input type="radio" name="buyin" value="10"><span>$10</span></label>
+        <label><input type="radio" name="buyin" value="25" checked><span>$25 (my suggestion)</span></label>
+        <label><input type="radio" name="buyin" value="50"><span>$50</span></label>
+        <label><input type="radio" name="buyin" value="other"><span>Other</span></label>
+      </div>
+      <div class="f" id="other-wrap" hidden style="margin-top:12px"><label for="q-other">Monthly amount ($)</label><input type="number" id="q-other" name="other" min="1" step="1" inputmode="numeric"></div>
+      <p class="hint" style="margin:8px 0 0">Per month. You'll pay all 12 months up front. $0 means you're here for the squad, not the stakes.</p>
+    </fieldset>
+    <fieldset><legend>Your goals</legend>
+      <div class="chips" role="radiogroup" aria-label="Goal type">
+        <label><input type="radio" name="gtype" value="same" checked><span>Same goal every month</span></label>
+        <label><input type="radio" name="gtype" value="diff"><span>Different each month</span></label>
+        <label><input type="radio" name="gtype" value="mix"><span>A mix</span></label>
+      </div>
+      <div class="f" id="same-wrap" style="margin-top:14px"><label for="q-same">Your monthly goal, and how you'll show you did it</label><input type="text" id="q-same" name="same" placeholder="Read one book. I'll post the cover."></div>
+      <div id="diff-wrap" hidden style="margin-top:14px"><p class="hint" style="margin:0 0 10px">Make each one concrete. "Go to 8 yoga classes," not "be healthier."</p><div class="months-in" id="months-in"></div></div>
+    </fieldset>
+    <fieldset><legend>Jersey</legend>
+      <div class="chips" role="radiogroup" aria-label="Jersey">
+        <label><input type="radio" name="jersey" value="no" checked><span>No thanks</span></label>
+        <label><input type="radio" name="jersey" value="yes"><span>Yes, about $35</span></label>
+      </div>
+      <div id="jersey-wrap" hidden style="margin-top:14px">
+        <div class="f"><label for="q-size">Cut and size</label><select id="q-size" name="size"></select></div>
+        <div class="chips" role="radiogroup" aria-label="Delivery">
+          <label><input type="radio" name="ship" value="pickup" checked><span>I'm in SF, I'll pick it up</span></label>
+          <label><input type="radio" name="ship" value="ship"><span>Ship it to me (+$10)</span></label>
+        </div>
+      </div>
+    </fieldset>
+    <fieldset><legend>The rest</legend>
+      <div class="f" id="hud-wrap"><span class="lab" id="hud-l">Will you come to the monthly huddles?</span>
+        <div class="chips" role="radiogroup" aria-labelledby="hud-l">
+          <label><input type="radio" name="huddle" value="Most months" checked><span>Most months</span></label>
+          <label><input type="radio" name="huddle" value="Sometimes"><span>Sometimes</span></label>
+          <label><input type="radio" name="huddle" value="Probably just async"><span>Probably just async</span></label>
+        </div></div>
+      <div class="f"><label for="q-np">Nominate a nonprofit you care about</label><input type="text" id="q-np" name="np" placeholder="Name and website" required></div>
+      <div class="f"><label for="q-note">Anything else I should know? <small>(optional)</small></label><textarea id="q-note" name="note"></textarea></div>
+    </fieldset>
+    <fieldset><legend>The fine print</legend>
+      <label class="chk"><input type="checkbox" name="a1" required><span>I've read the rules.</span></label>
+      <label class="chk"><input type="checkbox" name="a2" required><span id="a2-t">I'm OK with my goals and my spot on the table being shared with the squad (never my buy-in).</span></label>
+      <label class="chk"><input type="checkbox" name="a3" required><span>I'll Venmo my full buy-in in one payment by December 31. Money I don't earn back goes to the nonprofit and isn't tax-deductible for me.</span></label>
+    </fieldset>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn main" type="submit" id="go" style="width:100%;justify-content:center">Sign me up</button>
+  </form>
+
+  <div id="done" hidden>
+    <p class="sent" id="sent" role="status"></p>
+    <div class="total"><span>Your Venmo total</span><b id="tot"></b></div>
+    <p class="hint" id="tot-break" style="margin:-8px 0 16px"></p>
+    <ol class="steps-n">
+      <li id="step1"></li>
+      <li><b>Venmo your total to @vidya-kaipa</b> in one payment with the note "Keepers 2027."</li>
+      <li>That's it. Welcome to the squad!</li>
+    </ol>
+    <div class="summary" id="sum" tabindex="0" aria-label="Your answers"></div>
+    <div class="btns"><button class="btn main" type="button" id="copy">Copy my answers</button><button class="btn ghost" type="button" id="edit" style="background:transparent;font-family:inherit;cursor:pointer">Edit</button></div>
+    <p class="hint" id="copied" role="status" style="margin-top:10px"></p>
+  </div>
+  </div>
+</dialog>
+
+<script>
+{
+  // Paste the Apps Script web app URL here (ends in /exec). Leave it empty and
+  // sign-ups fall back to "copy your answers and text them to me."
+  const SIGNUP_URL = "";
+
+  const people = [["Sam","#ff4d2e",100,6],["Priya","#139e90",100,6],["Jordan","#f5a524",83,3],["Alex","#5b7cfa",67,2],["Morgan","#c05bd6",50,0]];
+  document.getElementById("rows").innerHTML = people.map(([n,c,r,s],i)=>
+    `<div class="row"><span class="rk">${i+1}</span><span class="av" style="background:${c}" aria-hidden="true">${n[0]}</span><span class="nm"><b>${n}</b><small>${r}% hit rate</small><span class="bar"><i style="width:${r}%"></i></span></span><span class="tagp${s?"":" cold"}">${s?s+"-month streak":"Fresh start"}</span></div>`).join("");
+
+  const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  const $ = id => document.getElementById(id);
+  const dlg = $("dlg"), form = $("f"), KEY = "keepers-signup-draft";
+  $("months-in").innerHTML = MONTHS.map((m,i)=>`<div class="f" style="margin:0"><label for="q-m${i}">${m}</label><input type="text" id="q-m${i}" name="m${i}"></div>`).join("");
+  $("q-size").innerHTML = ["Men's","Women's"].flatMap(c=>["XS","S","M","L","XL","XXL"].map(z=>`<option>${c} ${z}</option>`)).join("");
+  $("q-size").value = "Women's M";
+
+  const val = n => { const el = form.elements[n]; return el ? (el.value||"").trim() : ""; };
+  const sync = () => {
+    $("other-wrap").hidden = val("buyin") !== "other";
+    const g = val("gtype");
+    $("same-wrap").hidden = g === "diff";
+    $("diff-wrap").hidden = g === "same";
+    $("same-wrap").querySelector("label").textContent = g === "mix" ? "Your usual monthly goal (fill in any months that are different below)" : "Your monthly goal, and how you'll show you did it";
+    $("jersey-wrap").hidden = val("jersey") !== "yes";
+    const priv = val("mode") === "private";
+    $("hud-wrap").hidden = priv;
+    $("mode-hint").textContent = priv ? "You'll stay off the table, and I'll check in with you one-on-one each month. Your goals stay between us." : "You'll be on the table, see everyone's goals, and can join the monthly huddles.";
+    $("a2-t").textContent = priv ? "I understand I'll check in with Vidya one-on-one and won't appear on the table." : "I'm OK with my goals and my spot on the table being shared with the squad (never my buy-in).";
+  };
+  const save = () => { try { const d = {}; for (const el of form.elements) { if (!el.name) continue; if (el.type==="radio") { if (el.checked) d[el.name]=el.value; } else if (el.type==="checkbox") d[el.name]=el.checked; else d[el.name]=el.value; } localStorage.setItem(KEY, JSON.stringify(d)); } catch(e) {} };
+  const load = () => { try { const d = JSON.parse(localStorage.getItem(KEY)||"null"); if (!d) return; for (const el of form.elements) { if (!el.name || !(el.name in d)) continue; if (el.type==="radio") el.checked = el.value===d[el.name]; else if (el.type==="checkbox") el.checked = !!d[el.name]; else el.value = d[el.name]; } } catch(e) {} };
+  load(); sync();
+  form.addEventListener("input", () => { sync(); save(); });
+  form.addEventListener("change", () => { sync(); save(); });
+
+  let opener = null;
+  const open = e => { opener = e.currentTarget; $("done").hidden = true; form.hidden = false; try { dlg.showModal(); } catch(_) { dlg.setAttribute("open",""); } $("q-name").focus(); };
+  document.querySelectorAll("[data-join]").forEach(b => b.addEventListener("click", open));
+  const close = () => { dlg.close(); opener && opener.focus(); };
+  $("dlg-x").addEventListener("click", close);
+  dlg.addEventListener("click", e => { if (e.target === dlg) close(); });
+  dlg.addEventListener("close", () => { opener && opener.focus(); });
+
+  // Sends the sign-up to the Google Sheet. Resolves true only when the sheet confirms it saved a row.
+  const send = async data => {
+    if (!SIGNUP_URL) return false;
+    try {
+      const r = await fetch(SIGNUP_URL, { method: "POST", body: JSON.stringify(data) });
+      const j = await r.json();
+      return !!(j && j.ok);
+    } catch (e) { return false; }
+  };
+  let lastSent = "";
+
+  const monthly = () => { const b = val("buyin"); return b === "other" ? Math.max(0, Math.round(Number(val("other"))||0)) : Number(b); };
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const g = val("gtype"), missing = [];
+    if (!val("name")) missing.push("your name");
+    if (!val("phone")) missing.push("a number to text you");
+    if (monthly() > 0 && !val("venmo")) missing.push("your Venmo handle");
+    if (val("buyin") === "other" && !(Number(val("other")) > 0)) missing.push("your monthly amount");
+    if (g !== "diff" && !val("same")) missing.push("your monthly goal");
+    if (g !== "same") { const filled = MONTHS.filter((m,i)=>val("m"+i)).length; if (g === "diff" && filled < 12) missing.push("a goal for every month"); }
+    if (!val("np")) missing.push("a nonprofit");
+    if (!(form.elements.a1.checked && form.elements.a2.checked && form.elements.a3.checked)) missing.push("the three fine-print boxes");
+    if (missing.length) { $("err").textContent = "Almost! Still need " + missing.join(", ") + "."; return; }
+    $("err").textContent = "";
+    const m = monthly(), jersey = val("jersey") === "yes", ship = jersey && val("ship") === "ship";
+    const priv = val("mode") === "private";
+    const total = m*12 + (jersey ? 35 : 0) + (ship ? 10 : 0);
+    const monthGoals = MONTHS.map((mo,i) => g === "same" ? val("same") : (val("m"+i) || val("same") || ""));
+    const goals = g === "same" ? ["Every month: " + val("same")]
+      : MONTHS.map((mo,i) => `${mo}: ${monthGoals[i] || "(not set)"}`);
+    const lines = [
+      "KEEPERS 2027 SIGN-UP",
+      "Name: " + val("name"),
+      "Mode: " + (priv ? "Private (off the table, 1:1 check-ins)" : "Community"),
+      "Instagram: " + (val("ig") || "-"),
+      "Phone: " + val("phone"),
+      "Venmo: " + (val("venmo") || "-"),
+      "Monthly buy-in: $" + m + " ($" + (m*12) + " for the year)",
+      "",
+      "GOALS",
+      ...goals,
+      "",
+      "Jersey: " + (jersey ? val("size") + ", " + (ship ? "ship to me" : "SF pickup") : "no"),
+      "Huddles: " + (priv ? "n/a (private)" : val("huddle")),
+      "Nonprofit: " + val("np"),
+      "Notes: " + (val("note") || "-"),
+      "Agreed to the rules: yes",
+      "Venmo total: $" + total
+    ];
+    const text = lines.join("\n");
+    $("sum").textContent = text;
+    $("tot").textContent = "$" + total;
+    $("tot-break").textContent = [`$${m} × 12 = $${m*12} buy-in`, jersey ? "$35 jersey (estimate)" : "", ship ? "$10 shipping" : ""].filter(Boolean).join(" + ") + (jersey ? ". The jersey price is an estimate until I order." : "");
+    $("copied").textContent = "";
+
+    const fallback = () => {
+      $("step1").innerHTML = "<b>Copy your answers</b> and send them to me by text or Instagram DM.";
+    };
+    if (!SIGNUP_URL) {
+      $("sent").textContent = ""; fallback();
+    } else if (text === lastSent) {
+      $("sent").className = "sent"; $("sent").textContent = "You're signed up! I've got your answers.";
+      $("step1").innerHTML = "<b>Your answers are in.</b> I'll text you to confirm.";
+    } else {
+      const btn = $("go"); btn.disabled = true; btn.textContent = "Sending…";
+      const ok = await send({
+        name: val("name"), mode: priv ? "Private" : "Community", instagram: val("ig"), phone: val("phone"), venmo: val("venmo"),
+        monthly: m, yearly: m*12, goalType: g, goals: monthGoals,
+        jersey: jersey ? "Yes" : "No", size: jersey ? val("size") : "", delivery: jersey ? (ship ? "Ship" : "SF pickup") : "",
+        huddles: priv ? "n/a (private)" : val("huddle"), nonprofit: val("np"), notes: val("note"), total
+      });
+      btn.disabled = false; btn.textContent = "Sign me up";
+      if (ok) {
+        lastSent = text;
+        $("sent").className = "sent"; $("sent").textContent = "You're signed up! I've got your answers.";
+        $("step1").innerHTML = "<b>Your answers are in.</b> I'll text you to confirm.";
+      } else {
+        $("sent").className = "sent bad"; $("sent").textContent = "Hmm, that didn't go through. No worries, just send me your answers instead.";
+        fallback();
+      }
+    }
+    form.hidden = true; $("done").hidden = false;
+    $("copy").focus({ preventScroll: true });
+    dlg.scrollTop = 0;
+  });
+  $("edit").addEventListener("click", () => { $("done").hidden = true; form.hidden = false; $("q-name").focus(); });
+  $("copy").addEventListener("click", async () => {
+    const text = $("sum").textContent;
+    try { await navigator.clipboard.writeText(text); $("copied").textContent = "Copied!"; }
+    catch (e) { const r = document.createRange(); r.selectNodeContents($("sum")); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); $("copied").textContent = "Your answers are selected. Copy them with your device's copy command."; }
+  });
+}
+</script>
+</body>
+</html>
