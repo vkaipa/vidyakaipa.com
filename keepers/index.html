@@ -20,9 +20,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#faf8f5;--ink:#15161a;--soft:#5d5f68;--card:#ffffff;--line:#ece9e4;--acc:#ff4d2e;--acc2:#139e90;--acct:#c9301a;--acc2t:#0b7a6f;--onacc:#fff;--tint:#fff0ec;--tint2:#e6f7f5}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1115;--ink:#f3f2ef;--soft:#a3a6b0;--card:#1a1d23;--line:#2a2e36;--acc:#ff6a4d;--acc2:#3fd4c4;--acct:#ff6a4d;--acc2t:#3fd4c4;--onacc:#0f1115;--tint:#2a1a17;--tint2:#13302d}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#0f1115;--ink:#f3f2ef;--soft:#a3a6b0;--card:#1a1d23;--line:#2a2e36;--acc:#ff6a4d;--acc2:#3fd4c4;--acct:#ff6a4d;--acc2t:#3fd4c4;--onacc:#0f1115;--tint:#2a1a17;--tint2:#13302d}
+:root{color-scheme:light;--bg:#faf8f5;--ink:#15161a;--soft:#5d5f68;--card:#ffffff;--line:#ece9e4;--acc:#ff4d2e;--acc2:#139e90;--acct:#c9301a;--acc2t:#0b7a6f;--onacc:#fff;--tint:#fff0ec;--tint2:#e6f7f5;--navbg:rgba(250,248,245,.88)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1115;--ink:#f3f2ef;--soft:#a3a6b0;--card:#1a1d23;--line:#2a2e36;--acc:#ff6a4d;--acc2:#3fd4c4;--acct:#ff6a4d;--acc2t:#3fd4c4;--onacc:#0f1115;--tint:#2a1a17;--tint2:#13302d;--navbg:rgba(15,17,21,.88)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1115;--ink:#f3f2ef;--soft:#a3a6b0;--card:#1a1d23;--line:#2a2e36;--acc:#ff6a4d;--acc2:#3fd4c4;--acct:#ff6a4d;--acc2t:#3fd4c4;--onacc:#0f1115;--tint:#2a1a17;--tint2:#13302d;--navbg:rgba(15,17,21,.88)}
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:clip;scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow:clip;position:relative}
@@ -112,7 +112,7 @@ footer b{color:var(--ink)}
 .btn.sm{min-height:44px;padding:0 18px;font-size:15px}
 .nav a:focus-visible,.links a:focus-visible{outline:3px solid var(--acct);outline-offset:2px}
 @media(max-width:640px){.links{display:none}.nav{justify-content:space-between}}
-@media(min-width:900px){.nav{position:sticky;top:0;z-index:5;padding:10px 0;background:var(--bg);-webkit-backdrop-filter:blur(10px)}}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5;padding:10px 0}.nav::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;z-index:-1;background:var(--navbg);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line);opacity:0;transition:opacity .2s}.nav.stuck::before{opacity:1}}
 dialog{border:0;padding:0;border-radius:24px;width:min(640px,calc(100vw - 24px));max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px -20px rgba(0,0,0,.5)}
 dialog::backdrop{background:rgba(15,17,21,.55)}
 .dl-head{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 24px;background:var(--card);border-bottom:1px solid var(--line)}
@@ -381,6 +381,9 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--acc2t);outline-o
     `<div class="row"><span class="rk">${i+1}</span><span class="av" style="background:${c}" aria-hidden="true">${n[0]}</span><span class="nm"><b>${n}</b><small>${r}% hit rate</small><span class="bar"><i style="width:${r}%"></i></span></span><span class="tagp${s?"":" cold"}">${s?s+"-month streak":"Fresh start"}</span></div>`).join("");
 
   const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  const nav = document.querySelector(".nav");
+  const onScroll = () => nav.classList.toggle("stuck", scrollY > 8);
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
   const $ = id => document.getElementById(id);
   const dlg = $("dlg"), form = $("f"), KEY = "keepers-signup-draft";
   $("months-in").innerHTML = MONTHS.map((m,i)=>`<div class="f" style="margin:0"><label for="q-m${i}">${m}</label><input type="text" id="q-m${i}" name="m${i}"></div>`).join("");
